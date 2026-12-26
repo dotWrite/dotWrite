@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas and volunteering
+    url: https://github.com/dotWrite/dotWrite/discussions
+    about: Talk with the DotWrite community.
+  - name: Security reporting guidance
+    url: https://github.com/dotWrite/dotWrite/blob/main/SECURITY.md
+    about: Keep sensitive details private.

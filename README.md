@@ -1,21 +1,33 @@
-# DotWrite v0.2.0 Community Beta
+<div align="center">
+  <h1>.write</h1>
+  <p><strong>DotWrite Community Edition</strong> · Just write.</p>
+  <p>A lightweight rich-text editor for your Mac. Free forever, with drafts saved on your device.</p>
+  <p><a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0"><strong>Download for Apple Silicon</strong></a> &nbsp; · &nbsp; <a href="INSTALLATION.md">Installation guide</a> &nbsp; · &nbsp; <a href="https://dotwrite.github.io/">Website</a> &nbsp; · &nbsp; <a href="https://github.com/dotWrite/dotWrite/discussions">Discussions</a></p>
+</div>
 
-**.write** · Just write.
+![A Kyoto itinerary in DotWrite with three drafts, a table and a floating formatting dock](screenshots/kyoto.png)
 
-DotWrite is a lightweight, local-first rich-text editor. Write and format notes, edit tables, add code blocks, paste images and attach files. Drafts save on your device. Use **File → Save As** to keep a portable `.write` file with its attachments.
+## Start writing
 
-This is an experimental build for **Apple Silicon Macs**. Keep separate copies of important work and edit each file in one window at a time. If you used an internal build, save your drafts as `.write` files before replacing it. Internal drafts do not appear automatically in the Community Beta.
+Open a draft and type. Use **/** for a heading, table or code block. Paste a screenshot or drop a file next to your notes. Choose **File → Save As** to share a single **.write** document with its attachments.
 
-## Install on macOS
+- **Drafts** save locally as you type. Switch tabs and pick up where you left off.
+- **Tables** support merged cells, adjustable columns and spreadsheet paste.
+- **Code** has syntax highlighting, line numbers and a copy button.
+- **Your workspace** supports light and dark themes, custom colors and a dock you can rearrange.
 
-1. Open **Releases** in the distribution repository. Under **v0.2.0 → Assets**, download `DotWrite-0.2.0-macos-arm64.dmg` and `SHA256SUMS.txt` to the same folder. GitHub's source archives contain distribution documents only.
-2. In Terminal, change to that folder and run `shasum -a 256 -c SHA256SUMS.txt`. Stop if verification fails. A matching checksum confirms the file matches the listed bytes. It cannot verify the publisher.
-3. Open the DMG, drag **DotWrite** to **Applications**, eject the image and open DotWrite.
+[Studio notes in light mode](screenshots/studio.png) · [Code in dark mode](screenshots/code.png)
 
-**Before first launch** — This build uses an ad hoc signature. It has no Apple Developer ID signature or Apple notarization. Gatekeeper may block it or say the developer cannot be verified. Only proceed if you trust the download and have checked the file. After a blocked launch, macOS may offer **System Settings → Privacy & Security → Open Anyway** for this app. Follow [Apple's guidance](https://support.apple.com/en-us/102445). Do not disable system protections or override a malware, damage or tampering warning.
+## Community Beta · v0.2.0
 
-## Availability
+This experimental build is for Apple Silicon Macs. It is ad hoc signed and has no Apple notarization. macOS may block first launch. Read the [installation and security guidance](INSTALLATION.md) and keep a separate copy of important work.
 
-Updates are manual. Check **Releases** for new versions. This repository contains distribution documents only. The application source is private.
+[Release notes](CHANGELOG.md) · [SHA-256 checksum](https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt)
 
-Windows is on hold pending native installation and editing tests. The Windows test installer is unsigned. [Microsoft Defender SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) may show an unknown publisher or unrecognized app warning. Device policy or Smart App Control may block installation. Leave security controls enabled.
+Windows is awaiting native testing. Updates are manual.
+
+## Help shape DotWrite
+
+DotWrite is community-driven. [Report a bug](https://github.com/dotWrite/dotWrite/issues/new/choose), [share an idea](https://github.com/dotWrite/dotWrite/discussions) or [volunteer to help](CONTRIBUTING.md). Application source and development history are private. Source contributors participate by invitation.
+
+[Community guidelines](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [v0.2.0 license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
