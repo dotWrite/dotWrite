@@ -8,7 +8,7 @@ body:
     id: version
     attributes:
       label: DotWrite version and operating system
-      placeholder: v0.2.0 on macOS 15, Apple Silicon
+      placeholder: v0.2.0 on macOS 15 (Apple Silicon) or Windows 11 (x64)
     validations:
       required: true
   - type: textarea

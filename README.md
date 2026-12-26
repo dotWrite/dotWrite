@@ -1,8 +1,9 @@
 <div align="center">
   <h1>.write</h1>
   <p><strong>DotWrite Community Edition</strong> · Just write.</p>
-  <p>A lightweight rich-text editor for your Mac. Free forever, with drafts saved on your device.</p>
-  <p><a href="https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0"><strong>Download for Apple Silicon</strong></a> &nbsp; · &nbsp; <a href="INSTALLATION.md">Installation guide</a> &nbsp; · &nbsp; <a href="https://dotwrite.github.io/">Website</a> &nbsp; · &nbsp; <a href="https://github.com/dotWrite/dotWrite/discussions">Discussions</a></p>
+  <p>A lightweight rich-text editor for Mac and Windows. Free forever, with drafts saved on your device.</p>
+  <p><a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-macos-arm64.dmg"><strong>Download for Mac (Apple Silicon)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/DotWrite-0.2.0-windows-x64-setup.exe"><strong>Download for Windows x64</strong></a></p>
+  <p><a href="INSTALLATION.md">Installation guide</a> &nbsp; · &nbsp; <a href="https://dotwrite.github.io/">Website</a> &nbsp; · &nbsp; <a href="https://github.com/dotWrite/dotWrite/discussions">Discussions</a></p>
 </div>
 
 ![A Kyoto itinerary in DotWrite with three drafts, a table and a floating formatting dock](screenshots/kyoto.png)
@@ -20,11 +21,11 @@ Open a draft and type. Use **/** for a heading, table or code block. Paste a scr
 
 ## Community Beta · v0.2.0
 
-This experimental build is for Apple Silicon Macs. It is ad hoc signed and has no Apple notarization. macOS may block first launch. Read the [installation and security guidance](INSTALLATION.md) and keep a separate copy of important work.
+**Before installing**, read the [installation and security guide](INSTALLATION.md). The Mac app is ad hoc signed without Apple notarization, so Gatekeeper may block it. The Windows installer is unsigned and Microsoft Defender SmartScreen may warn that the app is unrecognized.
 
-[Release notes](CHANGELOG.md) · [SHA-256 checksum](https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt)
+[Release notes](CHANGELOG.md) · [All downloads](https://github.com/dotWrite/dotWrite/releases/tag/v0.2.0) · [Mac SHA-256](https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS.txt) · [Windows SHA-256](https://github.com/dotWrite/dotWrite/releases/download/v0.2.0/SHA256SUMS-windows-x64.txt)
 
-Windows is awaiting native testing. Updates are manual.
+Keep separate backups of important work. Updates are manual.
 
 ## Help shape DotWrite
 
